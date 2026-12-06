@@ -1,7 +1,5 @@
-# ============================================================
 # PennyPilot - track where your money goes
 # Tkinter builds the window, Matplotlib draws the charts.
-# ============================================================
 
 import csv                          # read and write the spending file
 import os                           # check whether the file exists yet
